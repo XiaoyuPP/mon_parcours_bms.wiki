@@ -1,0 +1,3 @@
+BMS (Battery Management System) is the intelligent brain behind modern battery packs. It is responsible for critical functions such as monitoring cell states (voltage, temperature, current), ensuring operational safety, optimizing performance, and extending battery life.
+From 2023 to 2025, I served as a System DRE (Design Release Engineer) for the Low-Voltage Battery System and a BMS Software Developer at NIO. My work spanned from system-level requirements and validation to embedded software development, ensuring the reliability and efficiency of NIO's pioneering battery electric vehicles.
+This repository documents my technical journey and contributions in this field.
